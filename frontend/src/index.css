@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+:root {
+  /* Primary Brand Palette (Forest Green & Soft Lime) */
+  --color-primary: #244A32;
+  --color-primary-hover: #1B3826;
+  --color-accent: #C8ED78;
+  --color-accent-hover: #B9E361;
+  --color-accent-soft: #EEF7D6;
+
+  /* Neutral Warm Off-White & Surfaces */
+  --bg-canvas: #F5F7F2;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #EFF3EA;
+  --color-border: #E5E9E0;
+  --color-border-strong: #CFD6C7;
+
+  /* Typography */
+  --color-text: #20231F;
+  --color-text-secondary: #4D534B;
+  --color-muted: #747A72;
+
+  /* Semantic Status Colors */
+  --status-success-text: #1E5631;
+  --status-success-bg: #ECF7E8;
+  --status-success-border: #C5E4BA;
+
+  --status-warning-text: #854D0E;
+  --status-warning-bg: #FEF9E7;
+  --status-warning-border: #FDE68A;
+
+  --status-error-text: #991B1B;
+  --status-error-bg: #FEF2F2;
+  --status-error-border: #FECACA;
+
+  --status-info-text: #244A32;
+  --status-info-bg: #F1F8E2;
+  --status-info-border: #D2E8A3;
+
+  --shadow-card: 0 1px 2px rgba(32, 35, 31, 0.04);
+  --shadow-popover: 0 12px 28px -6px rgba(32, 35, 31, 0.12), 0 4px 10px -2px rgba(32, 35, 31, 0.05);
+}
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    font-size: 16px;
+    background-color: var(--bg-canvas);
+    color: var(--color-text);
+  }
+
+  body {
+    background-color: var(--bg-canvas);
+    color: var(--color-text);
+    line-height: 1.5;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-sans);
+    color: var(--color-text);
+  }
+}
+
+/* Minimal, subtle view fade */
+@keyframes subtleFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.animate-fade-subtle {
+  animation: subtleFade 180ms ease-out both;
+}
+
+/* Neutral sage scrollbar */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: #CFD6C7;
+  border-radius: 9999px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb:hover {
+  background: #9BA592;
+}
