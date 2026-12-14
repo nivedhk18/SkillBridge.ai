@@ -1,3 +1,100 @@
+
+# ==============================
+# Environment Variables
+# ==============================
+
 .env
+.env.*
+!.env.example
+
+# ==============================
+# Python Virtual Environments
+# ==============================
+
 venv/
+.venv/
+env/
+ENV/
+
+# ==============================
+# Python Cache
+# ==============================
+
 __pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ==============================
+# Python Build Files
+# ==============================
+
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+
+# ==============================
+# Testing & Coverage
+# ==============================
+
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# ==============================
+# Type Checking & Linting
+# ==============================
+
+.mypy_cache/
+.ruff_cache/
+.pyright/
+
+# ==============================
+# Logs
+# ==============================
+
+*.log
+logs/
+
+# ==============================
+# AI / ML Models & Cache
+# ==============================
+
+models/
+checkpoints/
+*.pt
+*.pth
+*.h5
+*.pkl
+*.joblib
+*.onnx
+.cache/
+huggingface_cache/
+wandb/
+
+# ==============================
+# Jupyter
+# ==============================
+
+.ipynb_checkpoints/
+
+# ==============================
+# IDE
+# ==============================
+
+.idea/
+.vscode/
+
+# ==============================
+# Temporary Files
+# ==============================
+
+tmp/
+temp/
+*.tmp
+*.bak
